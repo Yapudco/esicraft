@@ -255,6 +255,7 @@ public final class EsicraftPlugin extends JavaPlugin {
       pm.registerEvents(new CraftRestrictionListener(this), this);
       pm.registerEvents(new RaceInteractionListener(this), this);
       pm.registerEvents(new RaceCombatListener(this), this);
+      pm.registerEvents(new fr.esicraft.race.listener.SylvanGrowthListener(this), this);
       pm.registerEvents(new GuildClaimListener(this), this);
       pm.registerEvents(this.specializationRules, this);
       pm.registerEvents(new ContractListener(this), this);

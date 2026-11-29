@@ -2,6 +2,11 @@
 
 Les changements récents du plugin, du plus récent au plus ancien. Le guide du joueur est dans le [README](README.md).
 
+## 29/11/2026 (cultures du Sylvain)
+
+### Nouveautés
+- **Sylvain** : les cultures à moins de 8 blocs de lui poussent 50 % plus vite (une chance sur deux de gagner un stade de plus à chaque poussée), pour tous ceux qui cultivent près de lui, et en plus de la saison naturelle. Réglages : `sylvan.growth.*`.
+
 ## 29/11/2026 (commande admin resetpeak)
 
 ### Nouveautés

@@ -432,6 +432,13 @@ airports:
   free-in-end: true                      # Aucune restriction dans l'End
   free-in-resource-world: true           # Aucune restriction dans le monde de ressources
 
+# Sylvain : les cultures proches de lui poussent plus vite
+sylvan:
+  growth:
+    enabled: true
+    radius: 8.0                          # Distance (blocs) à laquelle un Sylvain accélère les cultures
+    bonus-chance: 0.5                    # Chance qu'une culture gagne un stade de plus à chaque poussée (0.5 = +50 % de vitesse)
+
 # Montures : de quoi préférer le cheval et la route à l'élytre
 mounts:
   speed-amplifier: 0                     # Vitesse des chevaux, ânes, mulets, lamas et chameaux montés (0 = Vitesse I, -1 = aucun bonus)
