@@ -57,7 +57,7 @@ commands:
   esicraftadmin:
     description: Commandes d'administration Esicraft
     permission: esicraft.admin
-    usage: /esicraftadmin [setage|spawnraid|forcenexus|resetclaims|giveitems]
+    usage: /esicraftadmin [setage|spawnraid|givecoins|forcenexus|resetpeak]
   hub:
     description: Se reconnecter au serveur Hub (/server hub)
     aliases: [lobby, mainhub]

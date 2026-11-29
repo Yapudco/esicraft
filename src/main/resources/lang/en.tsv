@@ -1973,3 +1973,8 @@ Les Nains ne forgent ni armes ni armures en métal	Dwarves do not forge metal we
 &c❌ Vous êtes déjà en route : attendez d'arriver à destination.	&c❌ You are already on your way: wait until you reach your destination.
 &c❌ Ces rails appartiennent à la guilde &6	&c❌ These rails belong to the guild &6
  &c: seule la TNT peut les saboter !	 &c: only TNT can sabotage them!
+&cUtilisation : /esicraftadmin resetpeak <guilde>	&cUsage: /esicraftadmin resetpeak <guild>
+&aPic de membres de &e	&aMember peak of &e
+ &aremis à zéro : &c	 &areset: &c
+ &amembres. Les quotas de l'Âge en cours suivent désormais l'effectif actuel.	 &amembers. The current Age's quotas now follow the current headcount.
+  &e/esicraftadmin resetpeak <guilde> &7: Remettre à zéro le pic de membres (quotas d'Âge)	  &e/esicraftadmin resetpeak <guild> &7: Reset the member peak (Age quotas)

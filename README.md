@@ -370,7 +370,7 @@ Chaque métier a des **objets qu'il est seul à pouvoir fabriquer**, des **avant
 | Métier | Spécialité | Avantages | Défaut |
 | :--- | :--- | :--- | :--- |
 | ⛏ **Nain** (mineur) | Pioches et pelles | Hâte II et Vision nocturne sous la couche 0 · 15 % de chances de doubler un minerai | Lenteur I en plein soleil (au-dessus de la couche 60) · ne fabrique ni armes ni armures en métal |
-| 🌿 **Sylvain** (fermier) | Houes, poudre d'os, élevage, pommes dorées | Régénération I pour lui et les membres de sa guilde à moins de 4 blocs · récolte d'un clic droit avec replantation automatique | -20 % de dégâts au corps à corps |
+| 🌿 **Sylvain** (fermier) | Houes, poudre d'os, élevage, pommes dorées | Régénération I pour lui et les membres de sa guilde à moins de 4 blocs · récolte d'un clic droit avec replantation automatique · les **cultures à moins de 8 blocs de lui poussent 50 % plus vite** | -20 % de dégâts au corps à corps |
 | 🔨 **Forgeron** | Armures, épées, haches, boucliers, enclumes, meules, hauts-fourneaux | Résistance au feu permanente · 35 % de chances de doubler un lingot au four · enclume 2× moins chère en XP | Il a faim 25 % plus vite |
 | 🏹 **Rôdeur** (archer) | Arcs, arbalètes et flèches (jusqu'à l'Âge 3) | Ses flèches empoisonnent · +25 % de dégâts à distance · Vitesse I dans les plaines, forêts, jungles et taïgas | Lenteur I avec un plastron en diamant ou Netherite |
 | 🧪 **Arcaniste** (mage) | Enchantements, potions jetables, alambics (jusqu'à l'Âge 3) | +30 % d'XP · potions (bues ou jetées) qui durent 25 % plus longtemps · -20 % de dégâts magiques subis | +15 % de dégâts subis au corps à corps |
@@ -1003,6 +1003,7 @@ Un vote par catégorie, modifiable, jamais pour soi ; comptes de moins de 2 jour
 | `/esicraftadmin spawnraid <guilde> <type>` | Lancer un raid contre une guilde |
 | `/esicraftadmin givecoins <joueur> <montant>` | Donner des pièces |
 | `/esicraftadmin forcenexus <guilde>` | Réparer un Nexus |
+| `/esicraftadmin resetpeak <guilde>` | Remettre à zéro le pic de membres d'une guilde : les quotas d'Âge se calculent sur le plus grand effectif atteint pendant l'Âge, cette commande les ramène à l'effectif actuel |
 | `/money get\|set\|give\|take <joueur> [montant]` | Gérer l'argent des joueurs |
 | `/money top` | Classement des plus riches |
 | `/money rectify <facteur>` · `rectify status <joueur>` · `rectify reset [joueur\|all]` | Facteur anti-farm des primes de monstres |

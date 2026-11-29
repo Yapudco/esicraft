@@ -2,6 +2,16 @@
 
 Les changements récents du plugin, du plus récent au plus ancien. Le guide du joueur est dans le [README](README.md).
 
+## 29/11/2026 (cultures du Sylvain)
+
+### Nouveautés
+- **Sylvain** : les cultures à moins de 8 blocs de lui poussent 50 % plus vite (une chance sur deux de gagner un stade de plus à chaque poussée), pour tous ceux qui cultivent près de lui, et en plus de la saison naturelle. Réglages : `sylvan.growth.*`.
+
+## 29/11/2026 (commande admin resetpeak)
+
+### Nouveautés
+- **`/esicraftadmin resetpeak <guilde>`** : remet à zéro le pic de membres d'une guilde. Les quotas d'Âge se calculent sur le plus grand effectif atteint pendant l'Âge (pour empêcher de faire sortir ses membres avant de donner) ; cette commande les ramène à l'effectif actuel quand des membres sont partis pour de bon.
+
 ## 28/11/2026 (quota de fer de l'Âge 1 divisé par deux)
 
 ### Changements
