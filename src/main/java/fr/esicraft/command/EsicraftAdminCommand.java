@@ -110,6 +110,26 @@ public class EsicraftAdminCommand implements CommandExecutor {
                   break;
                }
             }
+            case "resetpeak": {
+               if (args.length < 2) {
+                  ChatUtil.sendMessage(sender, "&cUtilisation : /esicraftadmin resetpeak <guilde>");
+                  return true;
+               }
+
+               Guild target = this.plugin.getGuildManager().getGuildByName(args[1]);
+               if (target == null) {
+                  ChatUtil.sendMessage(sender, "&cGuilde introuvable.");
+                  return true;
+               }
+
+               int before = target.getEffectiveMemberCount();
+               target.resetPeakMembers();
+               int after = target.getEffectiveMemberCount();
+               this.plugin.getDataManager().saveGuild(target);
+               ChatUtil.sendMessage(sender, "&aPic de membres de &e" + target.getName() + " &aremis à zéro : &c" + before + " &a→ &e" + after
+                  + " &amembres. Les quotas de l'Âge en cours suivent désormais l'effectif actuel.");
+               break;
+            }
             case "forcenexus": {
                if (args.length < 2) {
                   ChatUtil.sendMessage(sender, "&cUtilisation : /esicraftadmin forcenexus <guilde>");
@@ -146,6 +166,7 @@ public class EsicraftAdminCommand implements CommandExecutor {
       ChatUtil.sendRaw(sender, "  &e/esicraftadmin spawnraid <guilde> <type> &7: Lancer un raid");
       ChatUtil.sendRaw(sender, "  &e/esicraftadmin givecoins <joueur> <montant> &7: Donner de l'argent");
       ChatUtil.sendRaw(sender, "  &e/esicraftadmin forcenexus <guilde> &7: Réparer un Nexus");
+      ChatUtil.sendRaw(sender, "  &e/esicraftadmin resetpeak <guilde> &7: Remettre à zéro le pic de membres (quotas d'Âge)");
       ChatUtil.sendRaw(sender, "&8&m----------------------------------------");
    }
 }

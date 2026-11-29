@@ -1003,6 +1003,7 @@ Un vote par catégorie, modifiable, jamais pour soi ; comptes de moins de 2 jour
 | `/esicraftadmin spawnraid <guilde> <type>` | Lancer un raid contre une guilde |
 | `/esicraftadmin givecoins <joueur> <montant>` | Donner des pièces |
 | `/esicraftadmin forcenexus <guilde>` | Réparer un Nexus |
+| `/esicraftadmin resetpeak <guilde>` | Remettre à zéro le pic de membres d'une guilde : les quotas d'Âge se calculent sur le plus grand effectif atteint pendant l'Âge, cette commande les ramène à l'effectif actuel |
 | `/money get\|set\|give\|take <joueur> [montant]` | Gérer l'argent des joueurs |
 | `/money top` | Classement des plus riches |
 | `/money rectify <facteur>` · `rectify status <joueur>` · `rectify reset [joueur\|all]` | Facteur anti-farm des primes de monstres |

@@ -1006,6 +1006,7 @@ One vote per category, changeable, never for yourself; accounts under 2 days old
 | `/esicraftadmin spawnraid <guild> <type>` | Launch a raid against a guild |
 | `/esicraftadmin givecoins <player> <amount>` | Give coins |
 | `/esicraftadmin forcenexus <guild>` | Repair a Nexus |
+| `/esicraftadmin resetpeak <guild>` | Reset a guild's member peak: Age quotas are computed from the largest headcount reached during the Age, this brings them back to the current headcount |
 | `/money get\|set\|give\|take <player> [amount]` | Manage player money |
 | `/money top` | Ranking of the richest |
 | `/money rectify <factor>` · `rectify status <player>` · `rectify reset [player\|all]` | Anti-farm factor for monster bounties |

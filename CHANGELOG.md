@@ -2,6 +2,11 @@
 
 Les changements récents du plugin, du plus récent au plus ancien. Le guide du joueur est dans le [README](README.md).
 
+## 29/11/2026 (commande admin resetpeak)
+
+### Nouveautés
+- **`/esicraftadmin resetpeak <guilde>`** : remet à zéro le pic de membres d'une guilde. Les quotas d'Âge se calculent sur le plus grand effectif atteint pendant l'Âge (pour empêcher de faire sortir ses membres avant de donner) ; cette commande les ramène à l'effectif actuel quand des membres sont partis pour de bon.
+
 ## 28/11/2026 (quota de fer de l'Âge 1 divisé par deux)
 
 ### Changements

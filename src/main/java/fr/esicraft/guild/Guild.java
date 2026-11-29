@@ -117,6 +117,11 @@ public class Guild {
       this.peakMembersThisAge = Math.max(this.members.size(), Math.max(1, peak));
    }
 
+   /** Remet le pic de l'Âge à l'effectif actuel (commande admin) : les quotas d'Âge cessent de compter les membres déjà partis. */
+   public void resetPeakMembers() {
+      this.peakMembersThisAge = Math.max(1, this.members.size());
+   }
+
    public int getEffectiveMemberCount() {
       this.peakMembersThisAge = Math.max(this.peakMembersThisAge, this.members.size());
       return Math.max(1, this.peakMembersThisAge);
